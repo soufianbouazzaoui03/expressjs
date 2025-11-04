@@ -1,0 +1,21 @@
+{
+  "name": "contact-backend-api",
+  "version": "1.0.0",
+  "description": "express backend api",
+  "license": "MIT",
+  "author": "soel-bou",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
